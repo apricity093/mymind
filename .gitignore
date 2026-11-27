@@ -18,6 +18,7 @@ mobile.png
 /HISTORY.md
 /check.md
 /report.md
+/mymind/wiki/
 /review_rag_experiment.md
 /待更新文档清单.md
 /说明
@@ -41,8 +42,6 @@ mobile.png
 /scripts/sync_agentic.ps1
 /scripts/run_agentic.sh
 /scripts/*_sync_files.txt
-/mymind/benchmarks/scripts/encode_three_branch_pilot.py
-/mymind/benchmarks/scripts/prepare_second_candidates.py
 
 # Local service credentials; keep configuration examples public
 .env
